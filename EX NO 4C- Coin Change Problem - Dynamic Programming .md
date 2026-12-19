@@ -25,7 +25,7 @@ If coin <= i, update dp[i] = min(dp[i], dp[i - coin] + 1).
 ## Program:
 ```
 Program to solve Coin Change problem using Dynamic Programming
-Developed by: Sanjev R M
+Developed by: SANJEV R M
 Register Number: 212223040186
 ```
 ```
