@@ -34,7 +34,7 @@ Constraints:
 ## Program:
 ```
 Program to find maximum subarray sum using Kadane's Algorithm
-Developed by: Sanjev R M
+Developed by: SANJEV R M
 Register Number: 212223040186
 ```
 ```
