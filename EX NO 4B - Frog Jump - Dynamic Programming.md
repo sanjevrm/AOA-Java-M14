@@ -30,7 +30,7 @@ A single integer – number of distinct ways to reach step n.
 ## Program:
 ```
 Program to solve Frog Jump using Dynamic Programming
-Developed by: Sanjev R M
+Developed by: SANJEV R M
 Register Number: 212223040186
 ```
 ```
